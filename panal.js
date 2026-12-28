@@ -3,16 +3,16 @@ const Panal = (() => {
   const F = { len: ['Lenguajes', 'Languages'], app: ['Para armar apps y webs', 'For building apps and sites'], dat: ['Datos y nube', 'Data and cloud'], pro: ['Programas', 'Programs'] };
   const H = [
     ['Kotlin', 'len', 'yago xdrop', 'Es con lo que hago mis apps Android. YaGo tiene 322 archivos en Kotlin.', 'What I use for my Android apps. YaGo has 322 Kotlin files.'],
-    ['JavaScript', 'len', 'dulce melotopia descargatito', 'La tienda, las demos y las ventanas de mis programas, sin frameworks.', 'The shop, the demos and my programs’ windows, with no frameworks.'],
+    ['JavaScript', 'len', 'dulce melotopia descargatito convertigato', 'La tienda, las demos y las ventanas de mis programas, sin frameworks.', 'The shop, the demos and my programs’ windows, with no frameworks.'],
     ['Jetpack Compose', 'app', 'yago xdrop', 'Las pantallas de mis dos apps Android.', 'The screens of both my Android apps.'],
     ['Supabase', 'dat', 'yago xdrop', 'Cuentas, base de datos, archivos y permisos por persona.', 'Accounts, database, files and per-person permissions.'],
     ['Android Studio', 'pro', 'yago xdrop', 'Donde programo, pruebo y compilo las apps.', 'Where I code, test and build the apps.'],
     ['Flutter', 'app', 'glam katze', 'Glam Nails Studio y Katze Kasse, dos apps que hice en la carrera.', 'Glam Nails Studio and Katze Kasse, two apps from my degree.'],
-    ['Python', 'len', 'melotopia descargatito', 'El arreglo musical de Melotopia y la cola de Descargatito.', 'Melotopia’s music arranger and Descargatito’s queue.'],
-    ['HTML y CSS', 'len', 'dulce melotopia descargatito', 'Interfaces que se acomodan al celular y a la compu, como esta página.', 'Interfaces that adapt to phones and computers, like this page.', 'HTML and CSS'],
+    ['Python', 'len', 'melotopia descargatito convertigato', 'El arreglo musical de Melotopia, la cola de Descargatito y el motor que arma los Word de Convertigato.', 'Melotopia’s music arranger, Descargatito’s queue and the engine that builds Convertigato’s Word files.'],
+    ['HTML y CSS', 'len', 'dulce melotopia descargatito convertigato', 'Interfaces que se acomodan al celular y a la compu, como esta página.', 'Interfaces that adapt to phones and computers, like this page.', 'HTML and CSS'],
     ['React', 'app', 'yago', 'El panel web con el que se administra YaGo.', 'The web panel used to manage YaGo.'],
     ['PostgreSQL', 'dat', 'yago xdrop', 'YaGo usa 56 tablas, búsqueda por cercanía y reglas de seguridad por fila.', 'YaGo uses 56 tables, nearby search and row-level security rules.'],
-    ['Git y GitHub', 'pro', 'yago melotopia descargatito', 'Ramas, pull requests, versiones y páginas publicadas.', 'Branches, pull requests, releases and published pages.', 'Git and GitHub'],
+    ['Git y GitHub', 'pro', 'yago melotopia descargatito convertigato', 'Ramas, pull requests, versiones y páginas publicadas.', 'Branches, pull requests, releases and published pages.', 'Git and GitHub'],
     ['Next.js', 'app', 'votatec', 'VotaTec y un marketplace, con páginas que se arman en el servidor.', 'VotaTec and a marketplace, with server-rendered pages.'],
     ['Laravel', 'app', '', 'Dos webs en equipo: la tienda D’Campo y la plataforma APRENDE365.', 'Two team websites: the D’Campo shop and the APRENDE365 platform.'],
     ['TypeScript', 'len', 'yago votatec', 'El panel de YaGo, sus funciones en la nube y VotaTec.', 'YaGo’s panel, its cloud functions and VotaTec.'],
@@ -30,7 +30,7 @@ const Panal = (() => {
     ['Docker', 'pro', '', 'Para levantar servicios iguales en cualquier computadora.', 'To run services the same way on any computer.'],
     ['Bizagi', 'pro', 'yago', 'El proceso de YaGo en BPMN, antes de programarlo.', 'YaGo’s process in BPMN, before coding it.'],
   ];
-  const P = { dulce: ['小糖', 'pastel'], yago: ['YaGo', 'yago'], melotopia: ['Melotopia', 'melotopia'], descargatito: ['Descargatito', 'descargatito'], xdrop: ['XDrop', 'xdrop'], votatec: ['VotaTec'], glam: ['Glam Nails'], katze: ['Katze Kasse'], prosync: ['ProSync'] };
+  const P = { dulce: ['小糖', 'pastel'], yago: ['YaGo', 'yago'], melotopia: ['Melotopia', 'melotopia'], descargatito: ['Descargatito', 'descargatito'], convertigato: ['Convertigato', 'convertigato'], xdrop: ['XDrop', 'xdrop'], votatec: ['VotaTec'], glam: ['Glam Nails'], katze: ['Katze Kasse'], prosync: ['ProSync'] };
   const c = document.getElementById('celdas'), d = document.getElementById('detalle'), f = document.getElementById('familias'); let l = 'es', toca = 0, fam = null;
   const nom = h => l === 'en' && h[5] || h[0], T = (es, en) => l === 'en' ? en : es;
   function marca() {

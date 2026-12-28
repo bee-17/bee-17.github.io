@@ -4,6 +4,7 @@ const EN = { saltar: 'Skip to projects', cuarto: 'A lilac 3D room with my projec
   yago1: 'An app for getting to know Lima.', yago2: 'It finds places, fairs and events near you, and Titi, the mascot, chats with you to plan your day. It’s my thesis project, built in a team of 2: an Android app, a web admin panel and a 56-table cloud database.',
   melo1: 'Your songs, even if the piano only has 8 keys.', melo2: 'Heartopia is a game where you can play instruments, but almost no song fits in so few keys. Melotopia adapts it without losing the melody, splits the parts between friends and plays it in the game.',
   desc1: 'Save and convert your videos, with a cat by your side.', desc2: 'Queue up several links and the ball of yarn rolls as they download. It converts to 8 formats, trims just the bit you want and remembers what was left. It’s for your own videos or free-to-use ones.',
+  conv1: 'Hand Calico a file and she gives it back the way you need it.', conv2: 'Calico, the cat in the box, lives in a corner of the desktop and can do 17 things with your documents and photos: turn a PDF into Word, scan a page, remove a background, sign… All on your computer, with no internet.', conv3: 'Its page',
   xdrop1: 'What did each figure really cost?', xdrop2: 'It’s the app for a small shop of buildable figures. It adds shipping and exchange rates, tells you at the fair if a price leaves a profit, and follows every box on its way. It works offline and syncs between two phones.',
   yo1: 'Hi, I’m Xio', yo2: 'I make complete websites and Android apps: the idea, the interface, the database, the tests and the release. I’m in the final term of Software Design and Development at TECSUP, where every semester ended with a project, and I run my own online shop.', yo3: 'I like an app to work well and also be a joy to open.' };
 const ES = {}, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -31,7 +32,7 @@ function sigue() {
 }
 addEventListener('scroll', sigue, { passive: true }); addEventListener('resize', sigue); sigue();
 
-const NOMBRES = { dulce: '小糖', yago: 'YaGo', melotopia: 'Melotopia', descargatito: 'Descargatito', xdrop: 'XDrop', yo: 'Xio' }, cartel = $('#nombre-objeto');
+const NOMBRES = { dulce: '小糖', yago: 'YaGo', melotopia: 'Melotopia', descargatito: 'Descargatito', convertigato: 'Convertigato', xdrop: 'XDrop', yo: 'Xio' }, cartel = $('#nombre-objeto');
 const libre = e => !e.target.closest('a,button,p,h1,h2,.hoja,#mas,#carga,header');
 addEventListener('pointermove', e => {
   if (e.pointerType === 'touch') return; Cuarto.mirar(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2); const o = libre(e) && e.clientX > innerWidth * .4 ? Cuarto.sobre(e.clientX, e.clientY) : (Cuarto.soltar(), null);
