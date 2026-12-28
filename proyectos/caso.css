@@ -45,7 +45,7 @@ input[type=range]{display:block;width:100%;height:2rem;margin-top:.2rem;accent-c
 @media (max-width:819px){
   .caso nav .volver{display:inline;padding:.4rem .2rem .4rem .9rem;font-size:1rem}.caso nav{gap:.8rem}
   .portada,.bloque{grid-template-columns:minmax(0,1fr)}.resumen .gancho{font-size:1.35rem}.lead,.bloque>div>p{font-size:1.125rem}
-  .grande{height:6.500rem;top:.6rem}.portada:has(.grande) h1{padding-right:6.500rem;font-size:clamp(2.3rem,11vw,3.4rem)}.portada dl{margin-top:0}.siguiente .st{height:8rem}.siguiente{gap:1rem}.siguiente strong{font-size:2rem}
+  .grande{height:5.400rem;top:.8rem}.portada:has(.grande) h1{padding-right:6.500rem;font-size:clamp(1.8rem,8.9vw,3.4rem)}.portada dl{margin-top:0}.siguiente .st{height:6.200rem}.siguiente{gap:.8rem}.siguiente strong{font-size:clamp(1.4rem,7.4vw,2rem)}
   .celulares{display:flex;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--lado)*-1);border-radius:0;padding:1.6rem var(--lado)}.celulares .cel{flex:0 0 62vw;max-width:17rem;scroll-snap-align:center}.celulares .cel:nth-child(even){transform:none}
   .demo th,.demo td{font-size:.9375rem;padding:.6rem .15rem}.demo svg text{font-size:21px}
   .n2,.n4.pantallas,.decisiones,.flujo{grid-template-columns:minmax(0,1fr)}.flujo{gap:2.2rem}
